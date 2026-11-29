@@ -22,6 +22,7 @@ D("pona.la", REG_PONA_LA, DnsProvider(DSP_PONA_LA),
     CNAME("www", "pona-la.github.io."),
 
     TXT("@", "google-site-verification=qVqD07LaVt2BW6SYC0nhxewPMDPE4YE3GK1Afu1AO6A"),
+    TXT("@", "google-site-verification=4tDxES-H7oZfti3F4D--KJDKPNgG_rh-cVMRl2wzqqs"),
     TXT("_github-challenge-pona-la", "753989082a"),
     TXT("netlify-challenge", "VmF1Af4xSYK2GrwcmhSz0"),
 
