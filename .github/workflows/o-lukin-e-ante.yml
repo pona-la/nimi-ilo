@@ -18,7 +18,7 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
 
       - name: o kama e ilo DNSControl
-        uses: gacts/install-dnscontrol@f57e617cf52ee0c25df830201d9ada2ce69679f3 # v1.3.5
+        uses: gacts/install-dnscontrol@0516dda70c0f99bdc6300f322478d0e0f09587bd # v1.4.0
         with:
           version: v4.34.0
 
