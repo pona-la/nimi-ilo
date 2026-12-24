@@ -12,9 +12,6 @@ D("kulupu.la", REG_KULUPU_LA, DnsProvider(DSP_KULUPU_LA),
     CNAME("mewika", "grebedoc.dev."),
     TXT("_git-pages-repository.mewika", "https://kito.pona.la/tenpo-kulupu-pi-akesi-suli-llc/kulupu.la.git"),
 
-    // ilo Spliit
-    CNAME("mani", "horse.pcarrier.com."), // tenpo kulupu la ilo li sona e mani kulupu
-
     // ilo Purelymail
     MX("@", 0, "mailserver.purelymail.com."),
     CNAME("purelymail1._domainkey.kulupu.la.", "key1.dkimroot.purelymail.com."),
